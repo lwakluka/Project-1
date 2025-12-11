@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="page.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- SweetAlert2 -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <title>Rental</title>
+</head>
+<body class="bg-gray-100">
+  <!-- HEADER -->
+  <header class="flex flex-wrap justify-between items-center px-5 sm:px-10 py-5 bg-white shadow-md animate__animated animate__fadeInDown animate__slower">
+    <div class="flex flex-wrap gap-5 sm:gap-20 w-full sm:w-auto justify-between sm:justify-start items-center">
+      <h1 class="text-blue-800 font-bold text-2xl sm:text-3xl">
+        MORENT
+      </h1>
+
+      <div class="flex items-center justify-between border border-gray-200 rounded-3xl w-full sm:w-auto pl-5">
+        <input 
+          id="searchInput" 
+          type="text" 
+          placeholder="Search something here..." 
+          class="focus:outline-none w-full sm:w-auto"
+        >
+        
+        <!-- Filter Dropdown -->
+        <div class="relative">
+          <button id="filterBtn" class="px-3 py-2 rounded-lg hover:bg-gray-300 transition duration-300 ease-in-out transform hover:scale-105">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4h18M6 10h12M10 16h4" />
+            </svg>
+          </button>
+          <div id="filterMenu" class="hidden absolute right-0 mt-2 bg-white rounded-lg shadow-lg w-48 z-10 animate__animated animate__fadeIn">
+            <button class="filterOption block w-full text-left px-4 py-2 hover:bg-gray-100 transition">Sport</button>
+            <button class="filterOption block w-full text-left px-4 py-2 hover:bg-gray-100 transition">SUV</button>
+            <button class="filterOption block w-full text-left px-4 py-2 hover:bg-gray-100 transition">Sedan</button>
+            <button class="filterOption block w-full text-left px-4 py-2 hover:bg-gray-100 transition">Hatchback</button>
+            <button class="filterOption block w-full text-left px-4 py-2 hover:bg-gray-100 transition">Automatic</button>
+            <button class="filterOption block w-full text-left px-4 py-2 hover:bg-gray-100 transition">Manual</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-center gap-3 sm:gap-5 mt-4 sm:mt-0">
+      <!-- heart-icon -->
+      <button id="favHeaderBtn" class="text-2xl text-gray-300 border rounded-full px-1 pt-1.5 pb-1 transition-transform duration-300 hover:scale-110 hover:text-red-500">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-6 h-6">
+          <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 
+                   2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 
+                   4.5 2.09C13.09 3.81 14.76 3 16.5 3 
+                   19.58 3 22 5.42 22 8.5c0 3.78-3.4 
+                   6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+      </button>
+      <!-- bell-notification-icon -->
+      <button id="notificationBtn" class="text-2xl text-gray-300 border rounded-full px-1 pt-1 pb-1.5 transition-transform duration-300 hover:scale-110 hover:text-yellow-500">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" viewBox="0 0 24 24" class="w-6 h-6">
+          <path d="M12 24c1.326 0 2.402-1.074 2.402-2.4h-4.804C9.598 22.926 10.674 24 12 24zm6.364-6V11c0-3.07-1.64-5.64-4.364-6.32V4.5c0-.88-.716-1.6-1.6-1.6s-1.6.72-1.6 1.6v.18C7.64 5.36 6 7.93 6 11v7L4 20v1h16v-1l-1.636-2z"/>
+        </svg>
+      </button>
+      <!-- profile-image -->
+      <img class="w-10 h-10 rounded-full hover:scale-105 transition-transform duration-300" src="profile.jpg" alt="">
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="bannerContainer" class="min-h-screen w-full px-5 sm:px-10 pt-10">
+    <div class="flex flex-col lg:flex-row h-full gap-10">
+      <div id="bannerPopularBtn" class="flex flex-col gap-6 items-start w-full lg:w-1/2 bg-gradient-to-bl from-purple-900 via-purple-700 to-blue-500 p-6 sm:p-10 rounded-3xl text-white animate__animated animate__fadeInLeft animate__slower">
+        <h1 class="font-medium text-3xl sm:text-5xl">
+          The Best Platform <br> for Car rental
+        </h1>
+        <p>
+          Ease of doing a car rental safely and <br> reliably. Of course at a low price.
+        </p>
+        <button class="py-3 px-5 rounded-sm bg-blue-800 hover:bg-blue-600 transition duration-300 ease-in-out transform hover:scale-105">
+          Rental Car
+        </button>
+        <div class="w-full">
+          <img class="w-full animate__animated animate__zoomIn" src="car-3.png" alt="">
+        </div>
+      </div>
+      <div id="bannerRecommendedBtn" class="flex flex-col gap-6 items-start w-full lg:w-1/2 bg-gradient-to-b from-blue-900 via-purple-500 to-blue-400 p-6 sm:p-10 rounded-3xl text-white animate__animated animate__fadeInRight animate__slower">
+        <h1 class="font-medium text-3xl sm:text-5xl">
+          Easy way to rent a <br> car at a low price
+        </h1>
+        <p>
+          Providing cheap car rental services <br> and safe and comfortable facilities.
+        </p>
+        <button class="py-3 px-5 rounded-sm bg-blue-500 hover:bg-blue-400 transition duration-300 ease-in-out transform hover:scale-105">
+          Rental Car
+        </button>
+        <div class="w-full mt-auto">
+          <img class="w-full animate__animated animate__zoomIn" src="car-5.png" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BACK BUTTON -->
+  <button id="backBtn" class="hidden bg-white text-black px-4 py-2 rounded mx-10 mt-5 hover:bg-gray-200 transition duration-300 ease-in-out transform hover:scale-105 animate__animated animate__fadeInUp">
+    Go Back
+  </button>
+
+  <!-- BOOKING -->
+  <section class="mt-10 px-5 sm:px-10 animate__animated animate__fadeInUp">
+    <div class="flex flex-col lg:flex-row justify-between items-center gap-5">
+      <!-- pickup -->
+      <div class="w-full lg:w-2/5 bg-white rounded-xl flex flex-col lg:h-40 md:h-50 justify-evenly px-5 py-5 shadow hover:shadow-lg transition duration-300">
+        <label class="flex items-center gap-3">
+          <span class="relative flex h-3 w-3">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-blue-500"></span>
+          </span>
+          Pick-Up
+        </label>
+        <div class="flex flex-col sm:flex-row justify-between  lg:items-center gap-3">
+          <div>
+            <h5 class="p-1">Location</h5>
+            <select class="outline-none">
+              <option value="" disabled selected hidden>Select Pickup</option>
+            </select>
+          </div>
+          <hr class="hidden sm:block rotate-90 w-30">
+          <div>
+            <h5>Date</h5>
+            <input class="border-0 outline-0" type="date">
+          </div>
+          <hr class="hidden sm:block rotate-90 w-30">
+          <div>
+            <h5>Time</h5>
+            <input class="border-0 outline-0" type="time">
+          </div>
+        </div>
+      </div>
+      <!-- swap -->
+      <div class="bg-blue-800 h-15 w-15 rounded-xl flex items-center justify-center">
+        <button id="swapBtn" class="p-2 rounded-full text-white hover:text-gray-200 transition-transform duration-300 hover:scale-125">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-6 h-6">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7h13M4 7l3-3m-3 3l3 3M20 17H7m13 0l-3-3m3 3l-3 3" />
+          </svg>
+        </button>
+      </div>
+      <!-- dropoff -->
+      <div class="w-full lg:w-2/5 bg-white rounded-xl flex flex-col lg:h-40 md:h-50 justify-evenly px-5 py-5 shadow hover:shadow-lg transition duration-300">
+        <label class="flex items-center gap-3">
+          <span class="relative flex h-3 w-3">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-3 w-3 bg-blue-500"></span>
+          </span>
+          Drop-Off
+        </label>
+        <div class="flex flex-col sm:flex-row justify-between lg:items-center gap-3">
+          <div>
+            <h5 class="p-1">Location</h5>
+            <select class="outline-none">
+              <option value="" disabled selected hidden>Select Dropoff</option>
+            </select>
+          </div>
+          <hr class="hidden sm:block rotate-90 w-30">
+          <div>
+            <h5>Date</h5>
+            <input class="border-0 outline-0" type="date">
+          </div>
+          <hr class="hidden sm:block rotate-90 w-30">
+          <div>
+            <h5>Time</h5>
+            <input class="border-0 outline-0" type="time">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- POPULAR -->
+  <section class="p-5 sm:p-10 animate__animated animate__fadeInUp">
+    <div class="flex justify-between items-center mb-10">
+      <p class="text-gray-400 font-medium">
+        Popular Car
+      </p>
+      <button id="viewAllBtn" class="text-blue-900 font-medium hover:underline transition">
+        View All
+      </button>
+    </div>
+    <div id="popularCars" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    </div>
+  </section>
+
+  <!-- RECOMMENDED -->
+  <section class="p-5 sm:p-10 animate__animated animate__fadeInUp">
+    <p class="text-gray-400 font-medium">
+      Recommended Car
+    </p>
+    <div id="recommendedCars" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+    </div>
+    <button id="showMoreBtn" class="py-3 px-5 rounded-sm bg-blue-800 text-white block mx-auto mt-10 hover:bg-blue-600 transition duration-300 ease-in-out transform hover:scale-105">
+      Show more cars
+    </button>
+  </section>
+  
+  <!-- MODAL -->
+  <div id="modalContainer" class="animate__animated animate__fadeIn"></div>
+
+  <!-- FOOTER -->
+  <footer class="bg-white w-full p-5 sm:p-10 flex flex-col gap-10 animate__animated animate__fadeInUp">
+    <div class="flex flex-col lg:flex-row justify-between gap-10">
+      <div>
+        <h3 class="text-blue-800 font-bold text-3xl">
+          MORENT
+        </h3>
+        <p class="mt-7 mb-7">
+          Our vision is to provide convenience <br> and help increase your sales business
+        </p>
+        <a href="index.html" class="text-blue-800 hover:text-blue-500 transition">
+          Home
+        </a>
+      </div>
+      <div class="flex flex-col sm:flex-row gap-10 sm:gap-20">
+        <div>
+          <h5 class="font-medium text-lg">About</h5>
+          <ul class="flex flex-col gap-5 mt-7">
+            <li class="hover:text-blue-500 transition">How it works</li>
+            <li class="hover:text-blue-500 transition">Featured</li>
+            <li class="hover:text-blue-500 transition">Partnership</li>
+            <li class="hover:text-blue-500 transition">Business Relation</li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-medium text-lg">Community</h5>
+          <ul class="flex flex-col gap-5 mt-7">
+            <li class="hover:text-blue-500 transition">Events</li>
+            <li class="hover:text-blue-500 transition">Blog</li>
+            <li class="hover:text-blue-500 transition">Podcast</li>
+            <li class="hover:text-blue-500 transition">Invite a friend</li>
+          </ul>
+        </div>
+        <div>
+          <h5 class="font-medium text-lg">Socials</h5>
+          <ul class="flex flex-col gap-5 mt-7">
+            <li class="hover:text-blue-500 transition">Discord</li>
+            <li class="hover:text-blue-500 transition">Instagram</li>
+            <li class="hover:text-blue-500 transition">Twitter</li>
+            <li class="hover:text-blue-500 transition">Facebook</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="flex flex-col gap-5 sm:gap-10">
+      <hr class="border border-gray-200">
+      <div class="flex flex-col sm:flex-row justify-between items-center font-medium gap-3 sm:gap-0">
+        <p>&copy;2022 MORENT. All rights reserved</p>
+        <div class="flex gap-5 sm:gap-20">
+          <p class="hover:text-blue-500 transition">Privacy & Policy</p>
+          <p class="hover:text-blue-500 transition">Terms & Condition</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="page.js"></script>
+</body>
+</html>

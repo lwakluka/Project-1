@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="style.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Car Rental</title>
+</head>
+<body class="overflow-x-hidden">
+
+    <section class="bg-[url('img-1.jpeg')] bg-cover bg-center bg-no-repeat min-h-screen w-full flex flex-col justify-between pb-5">
+        <!-- HEADER -->
+        <header class="flex flex-wrap justify-between items-center px-5 md:px-10 py-3 text-white sticky top-0 border-b backdrop-blur z-40">
+            <nav class="hidden w-full md:flex md:w-auto mb-3 md:mb-0">
+                <ul class="flex flex-wrap gap-4 md:gap-8 text-sm md:text-base">
+                    <li class="hover:scale-105 transition-transform duration-200">Details</li>
+                    <li class="hover:scale-105 transition-transform duration-200">Specs</li>
+                    <li class="hover:scale-105 transition-transform duration-200">Gallery</li>
+                </ul>
+            </nav>
+
+            <span id="head-span" class="hover:scale-105 transition-transform duration-200 text-lg md:text-xl font-semibold animate-fadeInUp md:mx-6">
+                PORSCHE
+            </span>
+
+            <div class="flex items-center gap-3 md:gap-5">
+                <span class="hover:scale-105 transition-transform duration-200 text-sm md:text-base cursor-pointer">
+                    Contact
+                </span>
+                <span id="head-button" class="rounded-full px-3 py-1 bg-gray-300/50 hover:scale-105 transition-all duration-200 cursor-pointer text-sm md:text-base animate-gentle-pulse">
+                    Customize
+                </span>
+            </div>
+        </header>
+
+        <!-- HERO -->
+        <div class="flex flex-col gap-50 md:gap-40 text-white px-5 md:px-10 py-8 md:py-16">
+            <div class="">
+                <h1 class="text-5xl md:text-8xl max-w-full md:max-w-[65ch] font-medium leading-tight animate-fadeInUp">
+                    The Journey to <br> Perfection.
+                </h1>
+            </div>
+
+            <div class="flex flex-col gap-6 md:gap-10">
+                <div class="flex flex-col md:flex-row md:justify-between md:items-end gap-4">
+                    <span class="text-sm md:text-base underline hover:text-gray-200 hover:scale-105 transition-all duration-300 animate-slideLeft">
+                        <a href="page.html">Book a Free Driving Experience</a>
+                    </span>
+                    <span class="w-full md:w-auto">
+                        <h3 class="text-base md:text-2xl text-end font-normal animate-fadeIn">
+                            Top performance requires <br class="hidden md:block"> more than perfect conditions <br class="hidden md:block"> especially just luck. 
+                        </h3>
+                    </span>
+                </div>
+
+                <div class="flex flex-col md:flex-row justify-between border-t pt-3 gap-4">
+                    <span class="">
+                        <p class="text-sm md:text-base">
+                            <span class="text-gray-400">01/</span>
+                            homepage
+                        </p>
+                    </span>
+
+                    <span class="md:flex-1">
+                        <p class="text-sm md:text-base">
+                            <span class="font-normal">Experience the new 911 GT3 RS in top form - </span>
+                            <span class="hidden md:inline"><br /></span>
+                            with increased race track performance
+                        </p>
+                    </span>
+
+                    <div class="flex items-center gap-2 justify-end md:justify-start hover:scale-105 transition-all duration-200 cursor-pointer">
+                        <span class="border-2 border-white px-2 text-sm py-[2px] rounded-full">
+                            SCROLL DOWN
+                        </span>
+                        <!-- right-down-arrow-icon-with-circle -->
+                        <img class="w-6 h-6 animate-bounce" src="icon-1.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAIN -->
+    <section class="min-h-screen w-full p-5 md:p-10">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-7 gap-4">
+            <span class="border px-4 py-1 rounded-full text-sm md:text-base">
+                UPDATES
+            </span>
+            <p class="text-sm md:text-base">
+                <span class="text-gray-500">02/</span>
+                details
+            </p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-8 h-auto">
+            <div class="lg:w-3/5 flex flex-col justify-between gap-8">
+                <h2 class="text-3xl md:text-6xl font-medium leading-tight animate-fadeInUp">
+                    Because the biggest challenge is to remain unbeatable
+                </h2>
+
+                <div>
+                    <p class="text-lg font-medium mb-4">Discover the 911 GT3 RS in detail.</p>
+                    <hr class="border-t border-gray-300">
+                </div>
+
+                <div class="flex flex-col md:flex-row justify-between gap-6">
+                    <div class="flex flex-col gap-4 md:w-2/5">
+                        <!-- wind-icon -->
+                        <img class="w-10 h-10" src="icon-2.png" alt="">
+                        <h4 class="font-medium text-lg">Downforce</h4>
+                        <p class="text-sm md:text-base">
+                            <span class="font-medium">The new 911 GT3 RS is set up for performance - </span>
+                            thanks to increased downforce and revised aerodynamics by Porsche Active Aerodynamics.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-col gap-4 md:w-2/5">
+                        <!-- car-icon -->
+                        <img class="w-10 h-10" src="icon-3.png" alt="">
+                        <h4 class="font-medium text-lg">Comfortable</h4>
+                        <p class="text-sm md:text-base">
+                            <span class="font-medium">The new 911 GT3 RS remains true to this motorsport philosophy - </span>
+                            despite this significantly expanded and further improved equipmment.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lg:w-2/5 h-auto bg-[url('img-2.jpg')] bg-center bg-cover bg-no-repeat rounded-2xl flex items-end min-h-[18rem]">
+                <!-- background-image -->
+                <div class="w-full md:w-1/2 p-3 md:ml-5 mb-5 bg-black/40 rounded-2xl backdrop-blur-sm">
+                    <!-- quotation-mark-icons -->
+                    <img src="icon-4.png" alt="">
+                    <p class="text-white text-sm md:text-base">
+                        <span class="font-medium">
+                            "With its multitude of sporty design features and technical details - 
+                        </span>
+                        911 GT3 RS is perfectly matched to its motorized role models."
+                    </p>
+                    <span class="text-white text-sm">- Oliver Blume</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCORDION -->
+    <section class="w-full p-5 md:p-10 mt-5">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-5 gap-6">
+            <p class="text-sm md:text-base">
+                <span class="text-gray-500">03/</span>
+                specifications
+            </p>
+            <h3 class="text-xl md:text-3xl md:w-2/5 font-medium">
+                Discover the 911 GT3 RS in details about the individual chapters.
+            </h3>
+        </div>
+
+        <!-- Accordion Container -->
+        <div id="accordion" class="space-y-4">
+
+          <!-- Accordion Item 1 -->
+          <section class="border-t border-b border-gray-200 bg-white/0">
+            <header class="flex md:flex-row items-start md:items-center justify-between p-4 md:p-5 cursor-pointer" data-accordion-header>
+              <div class="flex items-center gap-4 md:gap-20">
+                <div class="text-lg text-gray-400">01</div>
+                <div class="text-xl md:text-2xl font-semibold">Aerodynamics and Design</div>
+              </div>
+
+              <button aria-expanded="false" class="accordion-toggle inline-flex items-center justify-center w-10 h-10 rounded-full bg-gray-900 text-white transform transition-transform duration-200 hover:scale-105" data-accordion-button>
+                <!-- Right chevron -->
+                <svg class="w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 6l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+            </header>
+
+            <div class="px-4 md:px-6 pb-6 accordion-panel" data-accordion-panel>
+              <!-- CHILD 1: IMAGE -->
+              <div class="rounded-xl overflow-hidden mb-4">
+                <img src="img-3.jpg" alt="Car" class="w-full h-60 md:h-100 object-cover" />
+              </div>
+
+              <!-- CHILD 2: BUTTON and LARGE TEXT -->
+              <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
+                <h2 class="text-xl md:text-2xl font-bold">518 hp — Maximum power</h2>
+                <div>
+                  <button class="px-4 py-2 rounded-full bg-red-600 text-white font-medium shadow hover:scale-105 transition-transform duration-200">Learn More</button>
+                </div>
+              </div>
+
+              <!-- CHILD 3: Larger text, middle, small text + button + icon -->
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
+                <div class="md:col-span-2">
+                  <p class="text-lg font-semibold mb-2">As soon as the lights give the starting signal, the new 911 GT3 RS delivers unbelievable performance of up to 465 Nm on the circuit.</p>
+                  <p class="text-base text-gray-600 mb-3">Deliver Maximum Performance — The lightweight stainless steel sports exhaust system ensures an unfiltered sound experience up to a maximum of 9,000 rpm.</p>
+                </div>
+
+                <div class="flex flex-col items-start md:items-end gap-3">
+                  <div class="text-right">
+                    <div class="text-4xl font-extrabold">184<span class="text-red-600">+</span></div>
+                    <div class="text-sm text-gray-500">Top Speed (mph)</div>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <button class="px-3 py-2 rounded-full border font-medium flex items-center gap-2 hover:scale-105 transition-transform duration-200">
+                      <span>Details</span>
+                      <svg class="w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 6l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Accordion Item 2 -->
+          <section class="border-b border-gray-200 bg-white/0">
+            <header class="flex md:flex-row items-start md:items-center justify-between p-4 md:p-5 cursor-pointer" data-accordion-header>
+              <div class="flex items-center gap-4 md:gap-20">
+                <div class="text-lg text-gray-400">02</div>
+                <div class="text-xl md:text-2xl font-semibold">Lightweight Construction</div>
+              </div>
+
+              <button aria-expanded="false" class="accordion-toggle inline-flex items-center justify-center w-10 h-10 rounded-full bg-gray-900 text-white transform transition-transform duration-200 hover:scale-105" data-accordion-button>
+                <!-- Right chevron -->
+                <svg class="w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 6l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+            </header>
+
+            <div class="px-4 md:px-6 pb-6 accordion-panel" data-accordion-panel>
+              <!-- CHILD 1: IMAGE -->
+              <div class="rounded-xl overflow-hidden mb-4">
+                <img src="img-3.jpg" alt="Car" class="w-full h-60 md:h-100 object-cover" />
+              </div>
+
+              <!-- CHILD 2: BUTTON and LARGE TEXT -->
+              <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
+                <h2 class="text-2xl font-bold">Lightweight Body — Improved handling</h2>
+                <div>
+                  <button class="px-4 py-2 rounded-full bg-red-600 text-white font-medium shadow hover:scale-105 transition-transform duration-200">Explore</button>
+                </div>
+              </div>
+
+              <!-- CHILD 3: Larger text, middle, small text + button + icon -->
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
+                <div class="md:col-span-2">
+                  <p class="text-lg font-semibold mb-2">The new construction reduces weight while increasing rigidity for track-focused driving.</p>
+                  <p class="text-base text-gray-600 mb-3">Composite materials and optimized structure reduce mass without compromising safety.</p>
+                </div>
+
+                <div class="flex flex-col items-start md:items-end gap-3">
+                  <div class="text-right">
+                    <div class="text-4xl font-extrabold">60<span class="text-red-600">mph</span></div>
+                    <div class="text-sm text-gray-500">From 0 in only 3 s</div>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <button class="px-3 py-2 rounded-full border font-medium flex items-center gap-2 hover:scale-105 transition-transform duration-200">
+                      <span>Specs</span>
+                      <svg class="w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 6l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Accordion Item 3 -->
+          <section class="border-b border-gray-200 bg-white/0">
+            <header class="flex md:flex-row items-start md:items-center justify-between p-4 md:p-5 cursor-pointer" data-accordion-header>
+              <div class="flex items-center gap-4 md:gap-20">
+                <div class="text-lg text-gray-400">03</div>
+                <div class="text-xl md:text-2xl font-semibold">Engine Performance</div>
+              </div>
+
+              <button aria-expanded="false" class="accordion-toggle inline-flex items-center justify-center w-10 h-10 rounded-full bg-gray-900 text-white transform transition-transform duration-200 hover:scale-105" data-accordion-button>
+                <!-- Right chevron -->
+                <svg class="icon-chevron w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 6l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+            </header>
+
+            <div class="px-4 md:px-6 pb-6 accordion-panel" data-accordion-panel>
+              <!-- CHILD 1: IMAGE -->
+              <div class="rounded-xl overflow-hidden mb-4">
+                <img src="img-3.jpg" alt="Car" class="w-full h-60 md:h-100 object-cover" />
+              </div>
+
+              <!-- CHILD 2: BUTTON and LARGE TEXT -->
+              <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
+                <h2 class="text-2xl font-bold">Engine — 386 kW (525 PS)</h2>
+                <div>
+                  <button class="px-4 py-2 rounded-full bg-red-600 text-white font-medium shadow hover:scale-105 transition-transform duration-200">Performance</button>
+                </div>
+              </div>
+
+              <!-- CHILD 3: Larger text, middle, small text + button + icon -->
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
+                <div class="md:col-span-2">
+                  <p class="text-lg font-semibold mb-2">386 kW (525 PS) catapults you from 0-100 km/h in 3.2 seconds with a top speed of 296 km/h.</p>
+                  <p class="text-base text-gray-600 mb-3">Lightweight stainless steel sports exhaust system ensures a thrilling sound up to 9,000 rpm.</p>
+                </div>
+
+                <div class="flex flex-col items-start md:items-end gap-3">
+                  <div class="text-right">
+                    <div class="text-4xl font-extrabold">525<span class="text-red-600"> PS</span></div>
+                    <div class="text-sm text-gray-500">Peak Power</div>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <button class="px-3 py-2 rounded-full border font-medium flex items-center gap-2 hover:scale-105 transition-transform duration-200">
+                      <span>More</span>
+                      <svg class="w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 6l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Accordion Item 4 -->
+          <section class="border-b border-gray-200 bg-white/0">
+            <header class="flex md:flex-row items-start md:items-center justify-between p-4 md:p-5 cursor-pointer" data-accordion-header>
+              <div class="flex items-center gap-4 md:gap-20">
+                <div class="text-lg text-gray-400">04</div>
+                <div class="text-xl md:text-2xl font-semibold">Interior and Infotainment</div>
+              </div>
+
+              <button aria-expanded="false" class="accordion-toggle inline-flex items-center justify-center w-10 h-10 rounded-full bg-gray-900 text-white transform transition-transform duration-200 hover:scale-105" data-accordion-button>
+                <!-- Right chevron -->
+                <svg class="w-5 h-5" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M7 6l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+              </button>
+            </header>
+
+            <div class="px-4 md:px-6 pb-6 accordion-panel" data-accordion-panel>
+              <!-- CHILD 1: IMAGE -->
+              <div class="rounded-xl overflow-hidden mb-4">
+                <img src="img-3.jpg" alt="Car Interior" class="w-full h-60 md:h-100 object-cover" />
+              </div>
+
+              <!-- CHILD 2: BUTTON and LARGE TEXT -->
+              <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-4">
+                <h2 class="text-2xl font-bold">Comfort & Connectivity — Premium interior</h2>
+                <div>
+                  <button class="px-4 py-2 rounded-full bg-red-600 text-white font-medium shadow hover:scale-105 transition-transform duration-200">Discover</button>
+                </div>
+              </div>
+
+              <!-- CHILD 3: Larger text, middle, small text + button + icon -->
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
+                <div class="md:col-span-2">
+                  <p class="text-lg font-semibold mb-2">State-of-the-art infotainment keeps you connected on track and on the road with an intuitive interface and premium materials.</p>
+                  <p class="text-base text-gray-600 mb-3">Includes navigation, telemetry, and customizable driving profiles for the ultimate driving experience.</p>
+                </div>
+
+                <div class="flex flex-col items-start md:items-end gap-3">
+                  <div class="text-right">
+                    <div class="text-4xl font-extrabold">4<span class="text-red-600">+</span></div>
+                    <div class="text-sm text-gray-500">Driver Profiles</div>
+                  </div>
+
+                  <div class="flex items-center gap-2">
+                    <button class="px-3 py-2 rounded-full border font-medium flex items-center gap-2 hover:scale-105 transition-transform duration-200">
+                      <span>Explore</span>
+                      <svg class="w-4 h-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M7 6l5 4-5 4" stroke-linecap="round" stroke-linejoin="round"></path>
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="min-h-full w-full">
+        <div class="flex flex-col lg:flex-row justify-between items-start lg:items-center h-[30%] p-5 md:p-10 gap-6">
+            <p class="w-full lg:w-auto text-sm md:text-base">
+                <span class="text-gray-500">04/</span>
+                gallery
+            </p>
+
+            <h2 class="w-full lg:w-4/9 text-2xl md:text-5xl font-semibold">
+                Same Shoot of The Beauty from The Beast
+            </h2>
+
+            <div class="w-full lg:w-3/9 text-left lg:text-right">
+                <span class="border px-4 py-1 rounded-2xl text-sm md:text-base">360 EXPERIENCE</span>
+                <p class="mt-3 text-sm md:text-base">
+                    European models shown. Vehicle shown <br class="hidden md:block"> is equiped with the optional roll-cage <br class="hidden md:block"> not available ein the U.S.
+                </p>
+            </div>
+        </div>
+
+        <div class="relative h-[70%] w-full overflow-hidden px-4 md:px-10">
+            <div id="carouselTrack" class="flex w-[300%] h-full animate-scroll hover:[animation-play-state:paused] gap-5">
+                <!-- each card: made responsive via min-w and flex-shrink so they behave on mobile -->
+                <div class="min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">Best Nurburgring Lap Time Record</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-4.jpeg" alt="">
+                    <p class="text-sm md:text-base">Best lap time: 6 minutes 56 seconds</p>
+                </div>
+
+                <div class="group min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">More Contrast.</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-5.jpg" alt="">
+                    <p class="text-sm md:text-base">Keep it fast even in the dark</p>
+                </div>
+
+                <div class="group min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">Increased Comfort</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-6.jpeg" alt="">
+                    <p class="text-sm md:text-base">Stay still in place with comfort</p>
+                </div>
+
+                <div class="group min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">Best Nurburgring Lap Time Record</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-4.jpeg" alt="">
+                    <p class="text-sm md:text-base">Best lap time: 6 minutes 56 seconds</p>
+                </div>
+
+                <div class="group min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">More Contrast.</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-5.jpg" alt="">
+                    <p class="text-sm md:text-base">Keep it fast even in the dark</p>
+                </div>
+
+                <div class="group min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">Increased Comfort</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-6.jpeg" alt="">
+                    <p class="text-sm md:text-base">Stay still in place with comfort</p>
+                </div>
+
+                <!-- repeating to loop -->
+                <div class="group min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">Best Nurburgring Lap Time Record</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-4.jpeg" alt="">
+                    <p class="text-sm md:text-base">Best lap time: 6 minutes 56 seconds</p>
+                </div>
+
+                <div class="group min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">More Contrast.</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-5.jpg" alt="">
+                    <p class="text-sm md:text-base">Keep it fast even in the dark</p>
+                </div>
+
+                <div class="group min-w-[260px] md:min-w-[30%] lg:min-w-[11%] h-[80%] flex-shrink-0 transition-all duration-500 hover:min-w-[50%]">
+                    <h4 class="text-xl font-medium">Increased Comfort</h4>
+                    <img class="w-full h-44 md:h-48 lg:h-56 object-cover rounded-xl mt-5 mb-5" src="img-6.jpeg" alt="">
+                    <p class="text-sm md:text-base">Stay still in place with comfort</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="flex flex-col justify-around min-h-screen w-full bg-gray-200 p-5 md:p-10 mt-10">
+        <!-- background-image-with-GT3-RS -->
+        <div class="flex flex-col lg:flex-row justify-between gap-8">
+            <div class="flex flex-col lg:flex-row w-full lg:w-2/3 gap-8">
+                <div class="flex flex-col gap-4">
+                    <h5 class="text-lg md:text-xl font-bold">Navigation</h5>
+                    <ul class="flex flex-col gap-2 text-sm">
+                        <li>Header</li>
+                        <li>Details</li>
+                        <li>Specs</li>
+                        <li>Gallery(12)</li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col gap-4">
+                    <h5 class="text-lg md:text-xl font-bold">Other Pages</h5>
+                    <ul class="flex flex-col gap-2 text-sm">
+                        <li>Models</li>
+                        <li>Shopping Tools</li>
+                        <li>Porsche Shop</li>
+                        <li>Services</li>
+                        <li>Experience</li>
+                        <li>My Porsche</li>
+                    </ul>
+                </div>
+
+                <div class="flex flex-col gap-4">
+                    <h5 class="text-lg md:text-xl font-bold">Social Media</h5>
+                    <ul class="flex flex-col gap-2 text-sm">
+                        <li>Website</li>
+                        <li>Facebook</li>
+                        <li>Twitter</li>
+                        <li>Instagram</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="w-full lg:w-1/3 flex flex-col gap-6">
+                <h5 class="text-xl font-bold">Subscribe to Our Newsletter</h5>
+                <p class="text-sm md:text-base">Stay up-to date with Porsche latest tech news, product launch, and other cool things - all delivered in your inbox.</p>
+                <div class="w-full">
+                    <input class="outline-none w-full bg-transparent text-sm md:text-base" type="email" placeholder="Enter your email" />
+                    <hr class="border-t border-gray-400 w-full mt-2">
+                </div>
+                <span class="bg-black px-5 py-2 rounded-full text-white self-start hover:scale-105 transition-transform duration-200 cursor-pointer">Subscribe</span>
+            </div>
+        </div>
+
+        <div class="flex flex-col md:flex-row justify-between items-center mt-6 gap-6">
+            <div class="flex gap-5 font-bold text-sm">
+                <p>Terms & Conditions</p>
+                <p>Privacy Policy</p>
+            </div>
+
+            <p class="font-bold text-sm">&copy;2024 Porsche Cars North America, Inc.</p>
+
+            <div class="flex items-center gap-3 hover:scale-105 transition-transform duration-200 cursor-pointer">
+                <span class="border px-4 py-1 rounded-2xl text-sm">BACK TO TOP</span>
+                <!-- right-up-arrow-icon -->
+                <img class="w-7 h-7" src="icon-5.png" alt="">
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

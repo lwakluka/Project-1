@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Saira:ital,wght@0,100..900;1,100..900&family=Tiny5&display=swap');
+/* .saira-<uniquifier> {
+  font-family: "Saira", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+} */
+#head-span {
+    font-family: "Saira", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    font-size: 24px;
+}
+ /* small helper for smooth open/close */
+    .accordion-panel {
+      transition: max-height 350ms cubic-bezier(.2,.8,.2,1), opacity 250ms ease;
+      overflow: hidden;
+      max-height: 0;
+      opacity: 0;
+    }
+    .accordion-panel.open {
+      opacity: 1;
+    }
+/* subtle fades / slides / scale */
+      @keyframes fadeInUp {
+        0% { opacity: 0; transform: translateY(18px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes fadeIn {
+        0% { opacity: 0; }
+        100% { opacity: 1; }
+      }
+      @keyframes slideLeft {
+        0% { opacity: 0; transform: translateX(18px); }
+        100% { opacity: 1; transform: translateX(0); }
+      }
+      @keyframes slow-scroll {
+        0% { transform: translateX(0%); }
+        100% { transform: translateX(-50%); }
+      }
+
+      .animate-fadeInUp { animation: fadeInUp 700ms ease forwards; }
+      .animate-fadeIn { animation: fadeIn 900ms ease forwards; }
+      .animate-slideLeft { animation: slideLeft 800ms ease forwards; }
+      .animate-scroll { animation: slow-scroll 30s linear infinite; }
+
+      /* gentle pulsing for CTA emphasis (subtle) */
+      @keyframes gentle-pulse {
+        0% { transform: scale(1); }
+        50% { transform: scale(1.02); }
+        100% { transform: scale(1); }
+      }
+      .animate-gentle-pulse { animation: gentle-pulse 4s ease-in-out infinite; }
+
+      /* preserve reduced motion preference */
+      @media (prefers-reduced-motion: reduce) {
+        .animate-fadeInUp,
+        .animate-fadeIn,
+        .animate-slideLeft,
+        .animate-scroll,
+        .animate-gentle-pulse {
+          animation: none !important;
+        }
+      }
+
+      /* small utility for image height responsiveness when h-100 used in original */
+      .h-100 { height: 24rem; } /* fallback for desktop; responsive overrides using tailwind classes below */
+      @media (max-width: 768px) {
+        .h-100 { height: 16rem; }
+      }
